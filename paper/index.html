@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Research paper by Byungchan Hwang on adaptive multi-agent reinforcement learning in non-stationary markets."
+      content="Research on memory selection for tool-using agents and multi-agent reinforcement learning in financial markets."
     />
     <title>Paper · Byungchan Hwang</title>
     <link rel="stylesheet" href="../style.css" />
@@ -21,7 +21,34 @@
       </nav>
     </header>
     <main class="paper-page" id="paper">
-      <p class="eyebrow">PAPER / 2026</p>
+      <div class="paper-actions"><a href="#cpba">CPBA · 2027</a><a href="#marl">Adaptive MARL · 2026</a></div>
+      <article id="cpba">
+        <p class="eyebrow">MANUSCRIPT / KCSE 2027</p>
+        <h1>CPBA: Constraint-Preserving and Budget-Aware Memory Selection Algorithms for Tool-Using Agents</h1>
+        <p class="muted">KCSE 2027 · 8 pages · Korean</p>
+        <section class="paper-summary">
+          <h2>Abstract</h2>
+          <p>When a tool-using agent runs out of context space, which memories should it keep? CPBA reserves space for action constraints and the current state needed to complete the request, then fills the remaining token budget with optional memories.</p>
+          <p>Across 3,840 trials on 40 synthetic tasks, we varied the input budget and interaction history length. With a 2K-token budget, CPBA achieved 97.5% task success at every history length tested, 20 percentage points above Vector Top-k (77.5%).</p>
+        </section>
+        <div class="viewer-heading"><h2>Full paper</h2><div class="paper-actions">
+          <a href="../assets/cpba.pdf" target="_blank" rel="noopener noreferrer">Open PDF in new tab ↗</a>
+          <a class="button" href="../assets/cpba.pdf" download>Download PDF ↓</a>
+        </div></div>
+        <object class="pdf-viewer" data="../assets/cpba.pdf#view=FitH" type="application/pdf" aria-label="CPBA paper"></object>
+        <div class="mobile-pdf-pages">
+          <a href="../assets/paper-pages/cpba-1.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-1.jpg" width="1158" height="1638" alt="CPBA page 1 of 8"></a>
+          <a href="../assets/paper-pages/cpba-2.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-2.jpg" width="1158" height="1638" alt="CPBA page 2 of 8"></a>
+          <a href="../assets/paper-pages/cpba-3.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-3.jpg" width="1158" height="1638" alt="CPBA page 3 of 8"></a>
+          <a href="../assets/paper-pages/cpba-4.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-4.jpg" width="1158" height="1638" alt="CPBA page 4 of 8"></a>
+          <a href="../assets/paper-pages/cpba-5.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-5.jpg" width="1158" height="1638" alt="CPBA page 5 of 8"></a>
+          <a href="../assets/paper-pages/cpba-6.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-6.jpg" width="1158" height="1638" alt="CPBA page 6 of 8"></a>
+          <a href="../assets/paper-pages/cpba-7.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-7.jpg" width="1158" height="1638" alt="CPBA page 7 of 8"></a>
+          <a href="../assets/paper-pages/cpba-8.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-8.jpg" width="1158" height="1638" alt="CPBA page 8 of 8"></a>
+        </div>
+      </article>
+      <hr>
+      <p id="marl" class="eyebrow">PAPER / 2026</p>
       <h1>
         Comparative Analysis of Adaptive MARL Strategies in Non-Stationary
         Financial Markets
