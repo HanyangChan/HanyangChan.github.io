@@ -21,10 +21,23 @@
       </nav>
     </header>
     <main class="paper-page" id="paper">
-      <div class="paper-actions"><a href="#cpba">CPBA · 2027</a><a href="#marl">Adaptive MARL · 2026</a></div>
-      <article id="cpba">
-        <p class="eyebrow">MANUSCRIPT / KCSE 2027</p>
-        <h1>CPBA: Constraint-Preserving and Budget-Aware Memory Selection Algorithms for Tool-Using Agents</h1>
+      <h1>Research Papers</h1>
+      <style>
+        details{margin:20px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+        summary{padding:22px;cursor:pointer;background:var(--wash);color:var(--blue);font-weight:600}
+        summary strong{display:block;color:var(--ink);font-size:clamp(18px,3vw,23px);line-height:1.4;margin:10px 0}
+        summary small{display:block;color:var(--muted);font-weight:400}
+        summary:hover strong{color:var(--blue)}
+        details[open] summary{border-bottom:1px solid var(--line)}
+        .reader{padding:clamp(12px,3vw,26px)}
+        details{scroll-margin-top:90px}
+      </style>
+      <details id="cpba" name="papers">
+        <summary>01 · KCSE 2027 · Manuscript
+          <strong>CPBA: Constraint-Preserving and Budget-Aware Memory Selection Algorithms for Tool-Using Agents</strong>
+          <small>LLM agent memory · 8 pages · Abstract &amp; PDF</small>
+        </summary>
+        <div class="reader">
         <p class="muted">KCSE 2027 · 8 pages · Korean</p>
         <section class="paper-summary">
           <h2>Abstract</h2>
@@ -46,13 +59,14 @@
           <a href="../assets/paper-pages/cpba-7.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-7.jpg" width="1158" height="1638" alt="CPBA page 7 of 8"></a>
           <a href="../assets/paper-pages/cpba-8.jpg" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/paper-pages/cpba-8.jpg" width="1158" height="1638" alt="CPBA page 8 of 8"></a>
         </div>
-      </article>
-      <hr>
-      <p id="marl" class="eyebrow">PAPER / 2026</p>
-      <h1>
-        Comparative Analysis of Adaptive MARL Strategies in Non-Stationary
-        Financial Markets
-      </h1>
+        </div>
+      </details>
+      <details id="marl" name="papers">
+        <summary>02 · KIIT Summer Conference 2026 · Published
+          <strong>Comparative Analysis of Adaptive MARL Strategies in Non-Stationary Financial Markets</strong>
+          <small>Multi-agent reinforcement learning · 5 pages · Abstract, PDF &amp; code</small>
+        </summary>
+        <div class="reader">
       <p>
         Minju Yang, <strong>Byungchan Hwang</strong>, Dogyeom Kim, Jinsoo Kim,
         Minwoo You, Subin Lim
@@ -174,6 +188,19 @@
           >Code & data ↗</a
         >
       </p>
+        </div>
+      </details>
+      <script>
+        function openPaper() {
+          const paper = document.getElementById(location.hash.slice(1));
+          if (paper?.matches('details')) {
+            paper.open = true;
+            paper.scrollIntoView();
+          }
+        }
+        openPaper();
+        window.addEventListener('hashchange', openPaper);
+      </script>
       <footer>
         <span
           >Inspired by
@@ -188,4 +215,3 @@
     </main>
   </body>
 </html>
-
